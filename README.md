@@ -1,45 +1,28 @@
 
-# Weather Data Analysis Web Application
+# PetsBest Insurance - Static Demo Site
 
-## Technologies Used
-- **Programming Language**: Python
-- **Web Framework**: Flask
-- **Database ORM**: SQLAlchemy
+This is a simple, responsive, multi-page static website for a fictional pet insurance brand called "PetsBest". It includes:
 
-## Overview
-This web application serves as a comprehensive tool for weather data analysis. Developed using Python, it employs Flask for the back-end and SQLAlchemy for database interactions. The application is designed to ingest, analyze, and present weather data in a user-friendly interface.
+- Home, Plans, Claims, FAQ, About, and Contact pages
+- Shared navigation and footer
+- Responsive layout and modern styling
+- Client-side quote estimator (demo only)
 
----
+Not affiliated with any real company. Content and branding are placeholders.
 
-## Key Components
+## Run locally
 
-### Data Ingestion
-- **File**: `ingest.py`
-- **Description**: This component is responsible for data collection and storage.
+Open `index.html` directly in your browser, or serve the folder:
 
-### Statistical Analysis
-- **File**: `statistics.py`
-- **Description**: This component performs various statistical analyses on the weather data.
+```bash
+# Python 3
+python3 -m http.server 8080 --directory /workspace
+# Then open http://localhost:8080
+```
 
-### Database Models
-- **File**: `models.py`
-- **Description**: These SQLAlchemy models are used for database interactions.
-
-### Web Interface
-- **File**: `app.py`
-- **Description**: This file drives the web application, serving as the user interface for data presentation and analysis.
-
----
-
-## Installation and Setup
-
-1. Clone the GitHub repository.
-2. Install the required Python packages: `pip install -r requirements.txt`
-3. Run the application: `python app.py`
-
----
-
-## License
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
+## Customize
+- Update copy and imagery in the HTML files in the project root.
+- Adjust styles in `assets/css/styles.css`.
+- Modify the quote calculator logic in `assets/js/main.js`.
 
 

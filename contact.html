@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact - PetsBest Insurance</title>
+  <meta name="description" content="Contact PetsBest Insurance for support and sales inquiries." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/index.html" class="brand" aria-label="PetsBest Home">
+        <img src="/assets/img/logo.svg" alt="PetsBest logo" width="36" height="36" />
+        <span>PetsBest</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/plans.html">Plans</a></li>
+          <li><a href="/claims.html">Claims</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html" aria-current="page" class="btn btn-outline">Contact</a></li>
+          <li><a href="/plans.html#quote" class="btn">Get a quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="page-intro">
+      <h1>We’re here to help</h1>
+      <p>Have a question about coverage, pricing, or claims? Send us a message and we’ll get back to you.</p>
+    </section>
+
+    <section class="contact-grid">
+      <form class="contact-form" id="contact-form">
+        <label>
+          Your name
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Subject
+          <input type="text" name="subject" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+        <p class="muted">This demo form opens your email client; no data is stored.</p>
+      </form>
+
+      <aside class="contact-aside">
+        <h2>Contact details</h2>
+        <p><strong>Email:</strong> support@petsbest.example</p>
+        <p><strong>Phone:</strong> (555) 123-4567</p>
+        <p><strong>Hours:</strong> Mon–Fri, 8am–6pm</p>
+        <p><strong>Address:</strong> 123 Pet Lane, Suite 200, Boise, ID</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="/index.html" class="brand">
+          <img src="/assets/img/logo.svg" alt="PetsBest logo" width="28" height="28" />
+          <span>PetsBest</span>
+        </a>
+        <p class="muted">Demo site for a fictional pet insurance brand. Not affiliated with any real company.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/plans.html">Plans</a></li>
+          <li><a href="/claims.html">Claims</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="legal">
+        <p>© <span id="year"></span> PetsBest Insurance. All rights reserved.</p>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
