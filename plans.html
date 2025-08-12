@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Plans & Pricing - PetsBest Insurance</title>
+  <meta name="description" content="Compare pet insurance plans and get a personalized quote from PetsBest." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/index.html" class="brand" aria-label="PetsBest Home">
+        <img src="/assets/img/logo.svg" alt="PetsBest logo" width="36" height="36" />
+        <span>PetsBest</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="/plans.html" aria-current="page">Plans</a></li>
+          <li><a href="/claims.html">Claims</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html" class="btn btn-outline">Contact</a></li>
+          <li><a href="#quote" class="btn">Get a quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="page-intro">
+      <h1>Plans built for every pet</h1>
+      <p>Choose the right coverage and price for your dog or cat. Change your deductible and reimbursement to dial in the rate.</p>
+    </section>
+
+    <section class="plans-grid">
+      <article class="plan-card">
+        <h2>Essential</h2>
+        <p class="price">From $25/mo</p>
+        <ul>
+          <li>Accidents and illnesses</li>
+          <li>Diagnostics and prescriptions</li>
+          <li>Up to 80% reimbursement</li>
+        </ul>
+        <a class="btn btn-outline" href="#quote">Get a quote</a>
+      </article>
+      <article class="plan-card popular">
+        <h2>Plus</h2>
+        <p class="price">From $35/mo</p>
+        <ul>
+          <li>Everything in Essential</li>
+          <li>Exam fees covered</li>
+          <li>Up to 90% reimbursement</li>
+        </ul>
+        <a class="btn" href="#quote">Get a quote</a>
+      </article>
+      <article class="plan-card">
+        <h2>Elite</h2>
+        <p class="price">From $50/mo</p>
+        <ul>
+          <li>Everything in Plus</li>
+          <li>Rehab and alternative therapies</li>
+          <li>Highest annual limits</li>
+        </ul>
+        <a class="btn btn-outline" href="#quote">Get a quote</a>
+      </article>
+    </section>
+
+    <section id="quote" class="quote-section">
+      <div class="quote-card">
+        <h2>Get your instant quote</h2>
+        <form id="quote-form" novalidate>
+          <div class="form-grid">
+            <label>
+              Pet type
+              <select name="species" required>
+                <option value="dog">Dog</option>
+                <option value="cat">Cat</option>
+              </select>
+            </label>
+
+            <label>
+              Pet age
+              <input type="number" name="age" min="0" max="25" step="1" value="3" required />
+            </label>
+
+            <label>
+              Breed size
+              <select name="size" required>
+                <option value="small">Small</option>
+                <option value="medium">Medium</option>
+                <option value="large">Large</option>
+                <option value="giant">Giant</option>
+              </select>
+            </label>
+
+            <label>
+              Plan
+              <select name="plan" required>
+                <option value="essential">Essential</option>
+                <option value="plus" selected>Plus</option>
+                <option value="elite">Elite</option>
+              </select>
+            </label>
+
+            <label>
+              Deductible
+              <select name="deductible" required>
+                <option value="1000">$1,000</option>
+                <option value="500" selected>$500</option>
+                <option value="250">$250</option>
+              </select>
+            </label>
+
+            <label>
+              Reimbursement
+              <select name="reimb" required>
+                <option value="70">70%</option>
+                <option value="80" selected>80%</option>
+                <option value="90">90%</option>
+              </select>
+            </label>
+
+            <label>
+              ZIP code
+              <input type="text" name="zip" pattern="^[0-9]{5}$" placeholder="12345" required />
+            </label>
+          </div>
+          <div class="quote-actions">
+            <button type="submit" class="btn btn-lg">Calculate price</button>
+            <p class="muted">This is an estimate for demonstration only.</p>
+          </div>
+        </form>
+
+        <div id="quote-result" class="quote-result" hidden>
+          <h3>Your estimated price</h3>
+          <p class="est-price"><span id="est-price">$0</span> / month</p>
+          <p class="muted">Based on your selections. Actual price may vary.</p>
+          <a href="/contact.html" class="btn">Start enrollment</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="/index.html" class="brand">
+          <img src="/assets/img/logo.svg" alt="PetsBest logo" width="28" height="28" />
+          <span>PetsBest</span>
+        </a>
+        <p class="muted">Demo site for a fictional pet insurance brand. Not affiliated with any real company.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="/plans.html" aria-current="page">Plans</a></li>
+          <li><a href="/claims.html">Claims</a></li>
+          <li><a href="/faq.html">FAQ</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="legal">
+        <p>© <span id="year"></span> PetsBest Insurance. All rights reserved.</p>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
